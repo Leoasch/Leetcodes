@@ -1,8 +1,8 @@
 #ifdef LOCAL
     #include <vector>
+    #include <algorithm>
     using namespace std;    
 #endif
-#include <algorithm>
 /*
  * @lc app=leetcode id=1203 lang=cpp
  *
